@@ -1,0 +1,18 @@
+[project]
+name = "mytools"
+version = "0.1.0"
+description = "Simple tools, generated widh AI"
+authors = [
+    {name = "Vladimir Sumenko",email = "3760097@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10,<3.16"
+dependencies = [
+    "pyqt5 (>=5.15.2,<5.15.11)",
+    "pyqt5-qt5 (==5.15.2) ; sys_platform == 'win32'",
+    "pyinstaller (>=6.22.3,<7.0.0)",
+]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
