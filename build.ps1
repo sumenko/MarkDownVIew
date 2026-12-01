@@ -1,1 +1,1 @@
-pyinstaller --noconsole	--onefile MarkDownViewQt.py
+pyinstaller --noconsole	--onefile MarkDownView.py
